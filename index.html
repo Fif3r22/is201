@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From Scratch</title>
+  <link href="css/from_scratch.css" rel="stylesheet">
+</head>
+<body>
+  <!--Navigation Bar-->
+
+  <!--Title-->
+  <div id="intro">
+    <h1>(Basic) Music Theory</h1>
+    <p>Lorem ipsum</p>
+  </div>
+
+  <!--Quick nav-->
+  <table id="quick-nav">
+    <tr>
+      <td>
+        <a href="#notes">Notes</a>
+      </td>
+      <td>
+        <a href="#octaves">Octaves</a>
+      </td>
+      <td>
+        <a href="#octaves">Octaves</a>
+      </td>
+      <td>
+        <a href="#chromatic-scales">Chromatic Scales</a>
+      </td>
+      <td>
+        <a href="#major-scales">Major Scales</a>
+      </td>
+      <td>
+        <a href="#chords">Chords</a>
+      </td>
+    </tr>
+  </table>
+  
+
+  <!--Content-->
+  <div id="notes" class="section light-back">
+    <div class="content">
+      <h2>Tones</h2>
+      <p>A tone is the most basic unit of music. It is a sound that is played at a certain frequency.</p>
+    </div>
+  </div>
+
+  <div id="octaves" class="section dark-back">
+    <div class="content">
+      <h2>The Octave</h2>
+      <p>
+        The octave is how we can say that two different tones are in fact the same note.
+        If we play a tone at 440 Hz (440 vibrations per second), we call that note
+        "middle C". If we double the frequency to 880 Hz, however, the tone is also the note C.
+        Every time the tone's frequency doubles or halves, we get the same note at a higher or
+        lower frequency.
+      </p>
+    </div>
+  </div>
+
+  <div id="chromatic-scales" class="section light-back">
+    <div class="content">
+      <h2>Chromatic Scales</h2>
+      <p>
+        A scale is how we understand how different notes fit together. A scale starts with a
+        single note, and ends at the next octave. In between, we have a certain number of notes that
+        split the scale into an whole number of notes. Each next note is the frequency of the tone before 
+        it, multiplied by a fixed amount. If that amount is the 12th root of 2, we will get a scale that
+        has 12 notes in it. This is called a chromatic scale. Each tone in the scale gets progressively higher
+        until we arrive at the same note we began on, but an octave higher. The same pattern of notes repeats
+        infinitely for each octave above (in theory, at least.)
+      </p>
+      <p>
+        We can travel up or down scales. If we travel two notes up or down the scale, we call that jump
+        a "whole step". One note up or down is a "half step".
+      </p>
+    </div>
+  </div>
+
+  <div id="major-scales" class="section dark-back">
+    <div class="content">
+      <h2>Major Scales</h2>
+      <p>
+        The most mathematically basic kind of scale is the chromatic scale. But when we actually
+        play it, it doesn't sound very pleasant to the human ear. If we instead pick and choose
+        the notes within the chromatic scale that we want, we can construct a type of scale that
+        sounds much more pleasing. There are many ways to do this, and each different popular
+        pattern of notes is called a "mode". The most popular mode is called the Ionian mode, more
+        commonly known as the "major scale".
+      </p>
+      <p>
+        The major scale takes the notes of a chromatic scale and jumps through it with whole and half
+        steps. The pattern is two whole steps followed by one half step, then three whole steps
+        followed by one half step. If we start a major scale on a middle C (440 Hz), then we get the
+        most basic scale in music: the C major scale. The notes in this scale are C, D, E, F, G, A, B,
+        and back to C. If we start a major scale on a different note, we get a different sequence of notes.
+        We name a scale based on the note it starts on, so a D major scale is a major scale that starts on D.
+      </p>
+    </div>
+  </div>
+
+  <div id="chords" class="section light-back">
+    <div class="content">
+      <h2>Chords</h2>
+      <p>
+        If we play multiple notes from a scale either in sequence (melodically) or together (harmonically), 
+        we have a chord. The most basic chords are composed of the first, third, and fifth notes of a major
+        scale. So a C major chord is composed of  the notes C, E, and G.
+      </p>
+    </div>
+  </div>
+
+  <div id="video" class="section dark-back">
+    <div class="content">
+      <h2>Helpful Video</h2>
+      <p>Beolow is a video that further explains basic music theory.</p>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/WSB3iIkDy7o?si=X1WyVnlWE5XysiCQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- Embedded Tableau Viz
+  <div id="viz1797533538993" class="tableauPlaceholder" style="position: relative;">
+	  <noscript>
+	  	<a href='#'>
+	  		<img alt='How Music has changed over time An analysis of the Billboard Year-End Hot 100 Charts ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;HO&#47;HOWMUSICHASCHANGEDOVERTIMEMUSICWEBINAR2019&#47;DBSpotifyFeatures&#47;1_rss.png' style='border: none' />
+	  	</a>
+	  </noscript>
+	  <object class="tableauViz" style="display: none;" width="300" height="150">
+	  	<param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+	  	<param name="embed_code_version" value="3" />
+	  	<param name="site_root" value="" />
+	  	<param name="name" value="HOWMUSICHASCHANGEDOVERTIMEMUSICWEBINAR2019/DBSpotifyFeatures" />
+	  	<param name="tabs" value="no" />
+	  	<param name="toolbar" value="yes" />
+	  	<param name="static_image" value="https://public.tableau.com/static/images/HO/HOWMUSICHASCHANGEDOVERTIMEMUSICWEBINAR2019/DBSpotifyFeatures/1.png" />
+	  	<param name="animate_transition" value="yes" />
+	  	<param name="display_static_image" value="yes" />
+	  	<param name="display_spinner" value="yes" />
+	  	<param name="display_overlay" value="yes" />
+	  	<param name="display_count" value="yes" />
+	  	<param name="language" value="en-US" />
+	  </object>
+  </div>
+  <script type='text/javascript'>
+    var divElement = document.getElementById('viz1797533538993');
+    var vizElement = divElement.getElementsByTagName('object')[0];
+    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1552px';vizElement.style.height='2427px';}
+    else if ( divElement.offsetWidth > 500 ) {vizElement.style.width='1552px';vizElement.style.height='2427px';}
+    else { vizElement.style.width='100%';vizElement.style.height='8777px';}
+    var scriptElement = document.createElement('script');
+    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+  </script>
+  -->
+</body>
+</html>

@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+}
+
+.section {
+    padding: 5px 20px;
+}
+
+.content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.light-back {
+    background-color: lightgrey;
+}
+
+.dark-back {
+    background-color: grey;
+}
