@@ -3,26 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>From Scratch</title>
+  <title>Music Theory</title>
   <link href="css/from_scratch.css" rel="stylesheet">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
 </head>
 <body>
-  <!--Navigation Bar-->
-
-  <!--Title-->
-  <div id="intro">
+  <div id="intro" class="section">
     <h1>(Basic) Music Theory</h1>
-    <p>Lorem ipsum</p>
+    <p>
+      Music theory is the ideas, mathematics, and rules behind music. An understanding of music theory
+      can help you write, play, and listen to music better.
+    </p>
+    <p>More about the author <a href="" target="_blank">here</a>.</p>
   </div>
 
-  <!--Quick nav-->
-  <table id="quick-nav">
+  <table id="quick-nav" class="even">
     <tr>
       <td>
-        <a href="#notes">Notes</a>
+        On-Page Navigation:
       </td>
       <td>
-        <a href="#octaves">Octaves</a>
+        <a href="#tones">Tones</a>
       </td>
       <td>
         <a href="#octaves">Octaves</a>
@@ -39,16 +40,14 @@
     </tr>
   </table>
   
-
-  <!--Content-->
-  <div id="notes" class="section light-back">
+  <div id="tones" class="section odd">
     <div class="content">
       <h2>Tones</h2>
       <p>A tone is the most basic unit of music. It is a sound that is played at a certain frequency.</p>
     </div>
   </div>
 
-  <div id="octaves" class="section dark-back">
+  <div id="octaves" class="section even">
     <div class="content">
       <h2>The Octave</h2>
       <p>
@@ -61,7 +60,7 @@
     </div>
   </div>
 
-  <div id="chromatic-scales" class="section light-back">
+  <div id="chromatic-scales" class="section odd">
     <div class="content">
       <h2>Chromatic Scales</h2>
       <p>
@@ -80,7 +79,7 @@
     </div>
   </div>
 
-  <div id="major-scales" class="section dark-back">
+  <div id="major-scales" class="section even">
     <div class="content">
       <h2>Major Scales</h2>
       <p>
@@ -102,7 +101,7 @@
     </div>
   </div>
 
-  <div id="chords" class="section light-back">
+  <div id="chords" class="section odd">
     <div class="content">
       <h2>Chords</h2>
       <p>
@@ -113,47 +112,46 @@
     </div>
   </div>
 
-  <div id="video" class="section dark-back">
+  <div id="tableau" class="section even">
     <div class="content">
-      <h2>Helpful Video</h2>
-      <p>Beolow is a video that further explains basic music theory.</p>
+      <h2>Music Visualization</h2>
+      <p>
+        This interactive tableau visualization helps to demonstrate what notes make up basic chords,
+        and how their frequencies interact.
+      </p>
+    </div>
+    <tableau-viz
+      id="tableauViz"
+      src="https://public.tableau.com/views/IRONVIZMUSIC_2019_MUSICTHEORYFUNDAMENTALS/MUSICFUNDAMENTALS_IRONVIZMUSIC?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+      height="900px"
+      width="100vw">
+    </tableau-viz>
+  </div>
+
+  <div id="video" class="section odd">
+    <div class="content">
+      <h2>Further Information</h2>
       <iframe width="560" height="315" src="https://www.youtube.com/embed/WSB3iIkDy7o?si=X1WyVnlWE5XysiCQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <p>This video further explains basic music theory.</p>
+      <p>It explains:</p>
+      <ol>
+        <li>Topics from this page:
+          <ul>
+            <li>Notes</li>
+            <li>Chords</li>
+            <li>Scales</li>
+          </ul>
+        </li>
+        <li>And additional topics:
+          <ul>
+            <li>Accidentals (sharps and flats)</li>
+            <li>Minor chords</li>
+            <li>And more!</li>
+          </ul>
+        </li>
+      </ol>
     </div>
   </div>
 
-  <!-- Embedded Tableau Viz
-  <div id="viz1797533538993" class="tableauPlaceholder" style="position: relative;">
-	  <noscript>
-	  	<a href='#'>
-	  		<img alt='How Music has changed over time An analysis of the Billboard Year-End Hot 100 Charts ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;HO&#47;HOWMUSICHASCHANGEDOVERTIMEMUSICWEBINAR2019&#47;DBSpotifyFeatures&#47;1_rss.png' style='border: none' />
-	  	</a>
-	  </noscript>
-	  <object class="tableauViz" style="display: none;" width="300" height="150">
-	  	<param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
-	  	<param name="embed_code_version" value="3" />
-	  	<param name="site_root" value="" />
-	  	<param name="name" value="HOWMUSICHASCHANGEDOVERTIMEMUSICWEBINAR2019/DBSpotifyFeatures" />
-	  	<param name="tabs" value="no" />
-	  	<param name="toolbar" value="yes" />
-	  	<param name="static_image" value="https://public.tableau.com/static/images/HO/HOWMUSICHASCHANGEDOVERTIMEMUSICWEBINAR2019/DBSpotifyFeatures/1.png" />
-	  	<param name="animate_transition" value="yes" />
-	  	<param name="display_static_image" value="yes" />
-	  	<param name="display_spinner" value="yes" />
-	  	<param name="display_overlay" value="yes" />
-	  	<param name="display_count" value="yes" />
-	  	<param name="language" value="en-US" />
-	  </object>
-  </div>
-  <script type='text/javascript'>
-    var divElement = document.getElementById('viz1797533538993');
-    var vizElement = divElement.getElementsByTagName('object')[0];
-    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1552px';vizElement.style.height='2427px';}
-    else if ( divElement.offsetWidth > 500 ) {vizElement.style.width='1552px';vizElement.style.height='2427px';}
-    else { vizElement.style.width='100%';vizElement.style.height='8777px';}
-    var scriptElement = document.createElement('script');
-    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
-    vizElement.parentNode.insertBefore(scriptElement, vizElement);
-  </script>
-  -->
 </body>
 </html>

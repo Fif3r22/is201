@@ -1,5 +1,19 @@
 body {
     margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #eeeeee;
+}
+
+#intro {
+    background-image:
+      linear-gradient(to bottom, transparent 0%, #191919 100%), url("../assets/img/sheet-music.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#quick-nav {
+    padding: 5px 20%;
+    width: 100%;
 }
 
 .section {
@@ -12,10 +26,14 @@ body {
     padding: 0 20px;
 }
 
-.light-back {
-    background-color: lightgrey;
+.even {
+    background-color: #191919;
 }
 
-.dark-back {
-    background-color: grey;
+.odd {
+    background-color: #2a2a2a;
+}
+
+.even h2 {
+    text-align: right;
 }
