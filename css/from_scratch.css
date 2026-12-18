@@ -4,15 +4,19 @@ body {
     color: #eeeeee;
 }
 
+a {
+    color: orange;
+}
+
 #intro {
     background-image:
-      linear-gradient(to bottom, transparent 0%, #191919 100%), url("../assets/img/sheet-music.jpg");
+      linear-gradient(to top, #191919 25%, transparent 100%), url("../assets/img/sheet-music.jpg");
     background-size: cover;
     background-position: center;
 }
 
 #quick-nav {
-    padding: 5px 20%;
+    padding: 5px 10%;
     width: 100%;
 }
 
